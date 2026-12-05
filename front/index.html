@@ -1,0 +1,31 @@
+<!DOCTYPE html> <!-- le avisa al navegador que es HTML5 -->
+<html lang="es"> <!-- la página está en español -->
+<head>
+    <meta charset="UTF-8"> <!-- para que salgan bien los acentos y la ñ -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- para que se adapte al celular -->
+    <title>Login - Tienda de Ropa</title> <!-- texto de la pestaña -->
+    <link rel="stylesheet" href="styles.css"> <!-- conecta la hoja de estilos -->
+</head>
+<body class="centrado"> <!-- class = el nombre con el que el CSS le da estilo. centrado = pone todo en medio -->
+    <div class="tarjeta login"> <!-- la cajita del login -->
+        <h1>Tienda de Ropa</h1>
+        <p class="subtitulo">Inicia sesión para continuar</p>
+
+        <form id="formLogin"> <!-- id = nombre único para que login.js lo encuentre -->
+            <label>Correo</label>
+            <input type="email" id="correo" required> <!-- type email revisa el @, required no deja mandarlo vacío -->
+
+            <label>Contraseña</label>
+            <input type="password" id="contrasena" required> <!-- type password muestra puntitos -->
+
+            <p id="mensaje" class="mensaje"></p> <!-- vacío a propósito: aquí login.js escribe el error -->
+
+            <button type="submit" class="boton">Entrar</button> <!-- type submit = envía el formulario -->
+        </form>
+    </div>
+
+    <script src="login.js"></script> <!-- conecta el JS; va al final para que primero exista el HTML -->
+</body>
+</html>
+
+<!-- sigue: login.js -->

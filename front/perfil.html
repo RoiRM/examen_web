@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- para celular -->
+    <title>Perfil - Tienda de Ropa</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="barra"> <!-- barra de arriba con el nombre y los botones -->
+        <span class="marca">Tienda de Ropa</span>
+        <nav>
+            <a href="catalogo.html" class="boton-secundario">Catálogo</a> <!-- a href = link a otra página -->
+            <button id="btnSalir" class="boton-secundario">Cerrar sesión</button> <!-- perfil.js le da funcionamiento -->
+        </nav>
+    </header>
+
+    <main class="contenido">
+        <h1>Mi perfil</h1>
+        <!-- los párrafos con id están vacíos; perfil.js los llena con lo que regresa GET /perfil -->
+        <div class="tarjeta">
+            <p class="etiqueta">Nombre</p>
+            <p id="nombre" class="dato"></p>
+            <p class="etiqueta">Correo</p>
+            <p id="correo" class="dato"></p>
+        </div>
+    </main>
+
+    <script src="perfil.js"></script>
+</body>
+</html>
+
+<!-- sigue: perfil.js -->

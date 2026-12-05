@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- para celular -->
+    <title>Catálogo - Tienda de Ropa</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="barra">
+        <span class="marca">Tienda de Ropa</span>
+        <nav>
+            <a href="perfil.html" class="boton-secundario">Perfil</a>
+            <button id="btnSalir" class="boton-secundario">Cerrar sesión</button>
+        </nav>
+    </header>
+
+    <main class="contenido">
+        <h1>Catálogo</h1>
+
+        <!-- onclick = "al dar clic, ejecuta". Cada botón llama a cargarProductos (de catalogo.js) con su categoría -->
+        <div class="filtros">
+            <button class="filtro" onclick="cargarProductos('Todos')">Todos</button>
+            <button class="filtro" onclick="cargarProductos('Playeras')">Playeras</button>
+            <button class="filtro" onclick="cargarProductos('Pantalones')">Pantalones</button>
+            <button class="filtro" onclick="cargarProductos('Sudaderas')">Sudaderas</button>
+            <button class="filtro" onclick="cargarProductos('Chamarras')">Chamarras</button>
+            <button class="filtro" onclick="cargarProductos('Accesorios')">Accesorios</button>
+        </div>
+
+        <p id="mensaje" class="mensaje"></p> <!-- avisos (ej. "No hay productos") -->
+        <ul id="productos" class="lista"></ul> <!-- lista vacía; catalogo.js le mete un <li> por producto -->
+    </main>
+
+    <script src="catalogo.js"></script>
+</body>
+</html>
+
+<!-- sigue: catalogo.js -->
